@@ -416,7 +416,6 @@ def metasploit_search(query: str):
 if __name__ == "__main__":
     import sys
     print("=" * 60, file=sys.stderr)
-    print("🚀 Kali Security MCP Server Started!", file=sys.stderr)
+    print("Kali Security MCP Server Started!", file=sys.stderr)
     print("=" * 60, file=sys.stderr)
-    # ... 原有的启动代码 ...
     mcp.run()
