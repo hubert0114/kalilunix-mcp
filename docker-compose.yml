@@ -1,0 +1,19 @@
+version: '3.8'
+
+services:
+  kali-mcp:
+    build: .
+    container_name: kali-security-mcp
+    stdin_open: true
+    tty: true
+    cap_add:
+      - NET_RAW
+      - NET_ADMIN
+    security_opt:
+      - apparmor=unconfined
+    environment:
+      - PYTHONUNBUFFERED=1
+    volumes:
+      - ./logs:/home/kaliuser/app/logs
+    network_mode: host
+    restart: unless-stopped
